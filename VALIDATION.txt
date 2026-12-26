@@ -1,0 +1,12 @@
+WAFA Muse Skills validation
+Count: 1088
+Unique IDs: 1088
+Unique titles: 1088
+Empty required fields: 0
+Duplicate IDs: 0
+Duplicate titles: 0
+Unsafe instruction hits: 0
+Safety badges: {'Check first': 612, 'Safe': 408, 'Owner permission only': 68}
+Existing custom skills counted separately: 72
+Status: definition catalog, not all installed/tested in Muse
+Credit: MD. MEHEDI HASAN · Mehedi364 · WAFA ZONE
